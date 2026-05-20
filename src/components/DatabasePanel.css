@@ -1,0 +1,103 @@
+.database-panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #252526;
+}
+
+.database-panel-header {
+  padding: 8px 12px;
+  border-bottom: 1px solid #333;
+  background: #2d2d30;
+}
+
+.database-panel-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #bbb;
+  letter-spacing: 0.5px;
+}
+
+.database-panel-content {
+  flex: 1;
+  overflow: auto;
+  padding: 4px 0;
+}
+
+.database-panel-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+}
+
+/* Tree 样式 */
+.database-panel .ant-tree {
+  background: transparent;
+  color: #ccc;
+}
+
+.database-panel .ant-tree-treenode {
+  padding: 2px 8px;
+}
+
+.database-panel .ant-tree-treenode:hover {
+  background: #2a2d2e;
+}
+
+.database-panel .ant-tree-node-selected {
+  background: #094771 !important;
+}
+
+.database-panel .ant-tree-iconEle {
+  color: #75beff;
+}
+
+/* 表结构 */
+.table-structure {
+  margin-top: 16px;
+  border-top: 1px solid #333;
+}
+
+.table-structure-header {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #fff;
+  background: #2d2d30;
+}
+
+.table-structure-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Ant Design Table 样式覆盖 */
+.database-panel .ant-table {
+  background: transparent;
+  color: #ccc;
+}
+
+.database-panel .ant-table-thead > tr > th {
+  background: #2d2d30;
+  color: #ccc;
+  border-bottom: 1px solid #333;
+  font-weight: 500;
+  padding: 8px 12px;
+}
+
+.database-panel .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #333;
+  padding: 8px 12px;
+}
+
+.database-panel .ant-table-tbody > tr:hover > td {
+  background: #2a2d2e;
+}
+
+.database-panel .ant-table-small {
+  font-size: 12px;
+}

@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #1e1e1e;
+  color: #d4d4d4;
+}
+
+/* 欢迎屏幕 */
+.welcome-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.welcome-content {
+  text-align: center;
+  padding: 40px;
+}
+
+.welcome-content h1 {
+  font-size: 48px;
+  font-weight: 300;
+  margin-bottom: 16px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.welcome-content p {
+  font-size: 18px;
+  color: #888;
+  margin-bottom: 32px;
+}
+
+.open-folder-btn {
+  padding: 12px 32px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.open-folder-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* 主布局 */
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+}
+
+.sidebar {
+  height: 100%;
+  background: #252526;
+  border-right: 1px solid #333;
+}
+
+.editor-area {
+  height: 100%;
+  background: #1e1e1e;
+}
+
+.right-panel {
+  height: 100%;
+  background: #252526;
+  border-left: 1px solid #333;
+}
+
+.terminal-area {
+  height: 200px;
+  min-height: 100px;
+  background: #1e1e1e;
+  border-top: 1px solid #333;
+}
+
+/* 调整大小手柄 */
+.resize-handle-vertical {
+  width: 4px;
+  background: #333;
+  cursor: col-resize;
+  transition: background 0.2s;
+}
+
+.resize-handle-vertical:hover {
+  background: #007acc;
+}
+
+.resize-handle-horizontal {
+  height: 4px;
+  background: #333;
+  cursor: row-resize;
+  transition: background 0.2s;
+}
+
+.resize-handle-horizontal:hover {
+  background: #007acc;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4f4f4f;
+}

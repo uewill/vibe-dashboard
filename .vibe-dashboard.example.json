@@ -1,0 +1,41 @@
+{
+  "project": {
+    "name": "示例项目",
+    "description": "Vibe Dashboard 示例配置"
+  },
+  "database": {
+    "type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "password",
+    "database": "myapp"
+  },
+  "documents": {
+    "path": "./docs",
+    "files": ["README.md", "PRD.md", "API.md"]
+  },
+  "prototype": {
+    "path": "./src/main/resources/static",
+    "entry": "index.html"
+  },
+  "services": [
+    {
+      "name": "Spring Boot API",
+      "type": "java",
+      "command": "./mvnw spring-boot:run",
+      "port": 8080,
+      "healthCheck": "http://localhost:8080/actuator/health"
+    },
+    {
+      "name": "Vite Frontend",
+      "type": "web",
+      "command": "npm run dev",
+      "port": 5173
+    }
+  ],
+  "sync": {
+    "autoRefresh": true,
+    "refreshInterval": 5000
+  }
+}
